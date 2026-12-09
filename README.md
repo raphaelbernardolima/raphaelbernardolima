@@ -1,79 +1,40 @@
-<div align="center">
-  <h1>🥋 Raphael Bernardo | Design Engineer</h1>
-  <p><i>"Se você conhece o caminho amplamente, você o verá em todas as coisas. - Musashi Myamoto"</i></p>
-</div>
+# Raphael Bernardo
+
+**Design Engineer & Full-Stack Software Developer**
+
+Building vertical SaaS products, proprietary design systems, and high-conversion web applications with focus on product architecture, interface craft, and operational reliability.
+
+- **Education:** B.S. in Information Systems (FATEF) · Technical Degree in Computer Science (Fortec)
+- **Focus:** Design Systems, TypeScript Architecture, Multi-Tenant SaaS, UX Engineering & Motion Systems
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/raphael-bernardo-de-melo-lima-b77b4032a) · [raphaelbernardolima@gmail.com](mailto:raphaelbernardolima@gmail.com)
 
 ---
 
-### 🚀 Sobre Mim
+## Selected Work
 
-Desenvolvedor e Designer focado em **Arquitetura de Componentes** e **UI/UX de Alta Fidelidade**. Minha missão é transformar problemas de negócio em sistemas escaláveis e interfaces que respiram consistência.
-
-* 🎓 **Sistemas de Informação** na FATEF | Técnico em Informática (Fortec).
-* 🛠️ **Especialidade:** Design Systems, Atomic Design, design thiking e desenvolvimento front-end.
-* ⚡ **Mindset:** Se não for reutilizável, escalável e documentado, não está pronto.
-
----
-
-### 🏗️ minha Stack
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <b>UI/UX Design</b><br />
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-      <img src="https://img.shields.io/badge/Design_Tokens-black?style=flat-square" />
-      <img src="https://img.shields.io/badge/Auto_Layout-blue?style=flat-square" />
-    </td>
-    <td align="center" width="33%">
-      <b>Front-end & Mobile</b><br />
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-    </td>
-    <td align="center" width="33%">
-      <b>Backend & Cloud</b><br />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-    </td>
-  </tr>
-</table>
+| Project | Domain | Architecture & Highlights |
+|---|---|---|
+| **Ibolo** | Vertical SaaS · Confectionery & Bakeries | Multi-tenant storefront, interactive 6-step layered cake builder, B2B operations cockpit, kitchen display, thermal Eco printing, counter kiosk (`/totem`) and pickup board (`/tv`). Built with React, TypeScript, Tailwind CSS v4, `motion/react`, Zustand, Vitest, and Supabase (PostgreSQL RLS). |
+| **[ForgeOS](https://github.com/raphaelbernardolima/ForgeOS)** | Vertical SaaS · Metalwork & Fabrication | Operational management and quoting platform tailored for metalwork workshops. Built with TypeScript and modern web architecture. |
+| **WoodFlow** | Vertical SaaS · Carpentry & Joinery | Production and workflow system designed for carpentry and metalwork operations. |
+| **[SobraChef](https://github.com/raphaelbernardolima/SobraChef)** | Consumer Mobile · Culinary | Native Android recipe discovery app built in Kotlin to reduce food waste from available home ingredients. |
 
 ---
 
-### 📦 Projeto em Destaque:<br>
-<h3>Cloudnine Doceria</h3>
+## Technical Stack
 
-Sistema de gestão e PDV para o setor de food-service construído com foco em performance e experiência do usuário.
-- **Engenharia:** Design System MUI, Banco de dados blindado no supabase.
-- **Tech Stack:** React, TypeScript, Supabase (PostgreSQL).
-- **Diferencial:** Estrutura Atomic Design blindada contra débito técnico.
-
----
-
-### 📊 Estatísticas
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raphaelbernardolima&show_icons=true&theme=dracula&count_private=true" />
-  <img src="https://streak-stats.demolab.com?user=raphaelbernardolima&theme=dracula&hide_border=false&border_radius=8" height="170" />
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raphaelbernardolima/raphaelbernardolima/output/pacman-contribution-graph-dark.svg">
-  </picture>
-</div>
+| Area | Technologies |
+|---|---|
+| **Frontend & UI Engineering** | TypeScript, React, Next.js, Vite, Tailwind CSS v4, `motion/react`, PWA |
+| **Design Systems** | Semantic Design Tokens, Component Architecture, Accessibility (WCAG), Figma |
+| **Backend & Data** | Node.js, PostgreSQL, Supabase (Auth, RLS, Realtime, Edge Functions, RPCs) |
+| **Mobile** | React Native, Kotlin (Android) |
+| **Quality & Delivery** | Vitest, Testing Library, GitHub Actions CI/CD, Vercel |
 
 ---
 
-### 📫 Conecte-se comigo
+## Engineering Principles
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/raphael-bernardo-de-melo-lima-b77b4032a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:raphaelbernardolima@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
+1. **Systemic Craft:** Every interface is backed by semantic tokens, predictable state, and purposeful motion — never one-off hacks.
+2. **Product-Driven Architecture:** Software is designed around real operational bottlenecks (conversion, kitchen throughput, zero-leak multi-tenancy, offline resilience).
+3. **Verifiable Quality:** Static typing, automated tests, and CI pipelines are part of the definition of done.
